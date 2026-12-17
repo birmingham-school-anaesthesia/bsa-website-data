@@ -61,6 +61,18 @@
       "added": "2026-12-17"
     },
     {
+      "id": "2027-03-03-test-airway-skills-day",
+      "title": "BSA Test Airway Skills Day (TEST - do not publish)",
+      "start": "2027-03-03",
+      "time": "09:00-16:30",
+      "venue": "Test Education Centre, Queen Elizabeth Hospital Birmingham",
+      "audience": "Stage 1 and 2 anaesthetic residents",
+      "cost": "£50",
+      "summary": "Hands-on day covering videolaryngoscopy, front-of-neck access and awake tracheal intubation.",
+      "booking_url": "https://example.org/test-airway-day",
+      "added": "2026-12-17"
+    },
+    {
       "id": "2027-03-11-wrap",
       "title": "WRAP – West Midlands Regional Anaesthesia Programme",
       "start": "2027-03-11",
