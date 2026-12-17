@@ -3,7 +3,8 @@
 `events.json` is the list shown in the "Upcoming courses and events" box on
 https://www.thebsa.info/courses-events/. Past events hide themselves: an event
 stays on the site until the day after its `end` date (or `start` date if there
-is no `end`). You never need to delete old events, but you can tidy them up.
+is no `end`). A GitHub job ("Remove past events") then deletes it, and its
+flyer, from this file every night at about 3am, so you never need to.
 
 Flyers (PDF or image) go in `flyers/`. Keep file names lowercase with hyphens,
 e.g. `flyers/2027-02-10-airway-day.pdf`.
