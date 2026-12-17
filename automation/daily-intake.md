@@ -22,10 +22,10 @@ one entry per date. Follow the field rules in `events/README.md`. In short:
 - `id`: start date + short slug, e.g. `2027-02-10-airway-day`.
 - Dates as YYYY-MM-DD. If the year is not stated, use the next occurrence.
 - `summary`: one or two sentences in your own words.
-- `booking_url`: the organiser's public booking or information page. If the
-  only way to book is a personal email or phone number, leave `booking_url`
-  empty and note it in the pull request instead. Never put personal email
-  addresses or phone numbers in the file: the repo is public.
+- `booking_url`: the organiser's public booking or information page.
+- `booking_email`: only if the advert itself gives an email address for
+  booking or enquiries. Never add phone numbers, and never add an email that
+  appears only in forwarding headers or signatures: the repo is public.
 - `flyer`: if there is a flyer attachment, save it as
   `events/flyers/<id>.<pdf|jpg|png>` and point `flyer` at `flyers/<id>.<ext>`.
   Skip flyers over 5 MB and say so in the pull request.

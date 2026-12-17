@@ -32,11 +32,17 @@ const ids = new Set();
   for (const k of ["booking_url"]) {
     if (e[k] && !/^https?:\/\//.test(e[k])) errors.push(`${at}: ${k} must start with https://`);
   }
+  for (const m of [].concat(e.booking_email || [])) {
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) errors.push(`${at}: booking_email "${m}" is not an email address`);
+  }
+  for (const l of e.more_links || []) {
+    if (!l.text || !/^https?:\/\//.test(l.url || "")) errors.push(`${at}: more_links entries need text and an https:// url`);
+  }
   if (e.flyer && !/^https?:\/\//.test(e.flyer) && !existsSync(join(dirname(file), e.flyer))) {
     errors.push(`${at}: flyer file ${e.flyer} not found`);
   }
   for (const [k, v] of Object.entries(e)) {
-    if (typeof v !== "string" || k === "booking_url" || k === "flyer") continue;
+    if (typeof v !== "string" || k === "booking_url" || k === "flyer" || k === "booking_email") continue;
     const m = v.match(EMAIL);
     if (m && !ALLOWED_EMAILS.includes(m[0].toLowerCase())) errors.push(`${at}: ${k} contains an email address (public repo)`);
     if (PHONE.test(v)) errors.push(`${at}: ${k} contains a mobile number (public repo)`);
