@@ -1,5 +1,8 @@
 # Daily events intake (instructions for the Claude scheduled task)
 
+Keep the run short: read only the new adverts, do not explore the repo beyond
+the files named here, and do not remove past events (a GitHub job does that).
+
 You are updating the events list for the Birmingham School of Anaesthesia
 website (https://www.thebsa.info). The list lives in `events/events.json` in
 this repo. The webmaster approves every change by merging a pull request, so
@@ -31,10 +34,27 @@ one entry per date. Follow the field rules in `events/README.md`. In short:
   Skip flyers over 5 MB and say so in the pull request.
 - `added`: today's date.
 
+### Duplicates
+
+The same event often arrives more than once (a WhatsApp share and a forwarded
+email, a reminder, a flyer and a text version). Before adding an entry, compare
+it with every entry in `events/events.json`, every open pull request, and the
+other adverts in this run. Treat two as the same event when the start date
+matches and the title, organiser or venue clearly refer to the same thing, even
+if worded differently (e.g. "WRAP" and "West Midlands Regional Anaesthesia
+Programme"; "QEHB" and "Queen Elizabeth Hospital Birmingham").
+
+- Same event, nothing new: do not add it. List it under "Duplicates skipped"
+  with the email subject and which entry it matches.
+- Same event with new or corrected details (a booking link, a cost, a changed
+  time, a flyer): update the existing entry instead of adding a new one, and
+  list it under "Updated entries" with what changed.
+- Same title but a different date: it is a separate date of a repeating
+  course, so add it as its own entry.
+- Unsure: add it and say so under "Please check".
+
 Skip, and list under "Skipped" in the pull request with the reason:
 - events that have already finished;
-- events already in `events/events.json` or in an open pull request
-  (same title and start date, or clearly the same event);
 - anything that is not a course, event, conference, teaching session or
   fellowship relevant to anaesthetists or anaesthesia residents.
 If a key detail is missing or unclear (date, venue), still add the entry with
@@ -48,8 +68,8 @@ what is known and flag it under "Please check".
 - Commit and push, then open a pull request titled
   `New events for review (<today, e.g. 18 Dec 2026>)`. In the body, give a
   short table (Date | Event | Where | Source: Gmail/WhatsApp/NHSmail forward,
-  with the original email's subject), then "Please check" and "Skipped"
-  sections. End by saying: merge to publish, or delete any entry you don't
+  with the original email's subject), then "Updated entries", "Duplicates
+  skipped", "Please check" and "Skipped" sections (leave out empty ones). End by saying: merge to publish, or delete any entry you don't
   want before merging.
 - Assign the pull request to `Stumpyf1Allan` and request their review.
 
