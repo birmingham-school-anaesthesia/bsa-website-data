@@ -90,7 +90,8 @@
           "url": "https://forms.gle/ZfoQwvZmyJ75tSxM7"
         }
       ],
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer": "flyers/2027-03-11-wrap.pdf"
     },
     {
       "id": "2027-04-30-bacpac",
@@ -102,6 +103,17 @@
       "added": "2026-12-17"
     },
     {
+      "id": "2027-04-30-chest-drain",
+      "title": "Chest Drain Course (cadaveric)",
+      "start": "2027-04-30",
+      "venue": "Surgical Training Centre, Coventry",
+      "organiser": "West Midlands Surgical Training Centre",
+      "audience": "Stage 2 and 3 doctors",
+      "summary": "Multi-specialty cadaveric course covering Seldinger and surgical chest drain insertion. Supported by study leave budget.",
+      "booking_url": "https://www.mededcoventry.org/Surgical-Training-Centre/WMSTC-Courses/Chest-Drain",
+      "added": "2026-12-17"
+    },
+    {
       "id": "2027-05-10-mepa-consultants",
       "title": "MEPA – Managing Emergencies in Paediatric Anaesthesia (consultants)",
       "start": "2027-05-10",
@@ -109,6 +121,18 @@
       "venue": "Education Resource Centre, Birmingham Women's Hospital",
       "summary": "One-day high-fidelity simulation course, 5 CPD points.",
       "booking_email": "mepabch@gmail.com",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-05-12-anaesthesia-2027",
+      "title": "Anaesthesia 2027 (RCoA annual conference)",
+      "start": "2027-05-12",
+      "end": "2027-05-14",
+      "venue": "ICC Wales, Newport, and online",
+      "organiser": "Royal College of Anaesthetists",
+      "audience": "Clinicians and trainees",
+      "summary": "Theme: Beyond Boundaries. Early-bird 20% discount for bookings made before 31 December 2026.",
+      "booking_url": "https://www.rcoa.ac.uk/events/anaesthesia-2027",
       "added": "2026-12-17"
     },
     {
