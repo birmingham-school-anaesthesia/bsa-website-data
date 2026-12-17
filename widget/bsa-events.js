@@ -182,7 +182,16 @@
     return found;
   }
 
+  function inEditor() {
+    // Never touch the page inside the IONOS editor, or the list could be saved into the page.
+    if (/mywebsite-editor|website-builder|sitebuilder|ionos\./i.test(location.hostname)) return true;
+    if (document.querySelector("[contenteditable='true'], .cke_editable")) return true;
+    try { if (window.self !== window.top && !/thebsa\.info$/i.test(location.hostname)) return true; } catch (e) { return true; }
+    return false;
+  }
+
   function run() {
+    if (inEditor()) return;
     var targets = findTargets();
     if (!targets.length) return;
     addStyles();
