@@ -170,7 +170,8 @@
     var ps = document.querySelectorAll("p, div");
     for (var i = 0; i < ps.length; i++) {
       var p = ps[i];
-      if (p.children.length > 1) continue;
+      // Use the innermost match only, so an IONOS module wrapper is never replaced.
+      if (p.querySelector("p, div")) continue;
       if ((p.textContent || "").replace(/\s+/g, "") === "[events]") {
         var holder = document.createElement("div");
         holder.className = "bsa-events-holder";
