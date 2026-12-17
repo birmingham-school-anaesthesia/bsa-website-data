@@ -1,0 +1,40 @@
+{
+  "updated": "2026-12-17",
+  "events": [
+    {
+      "id": "2027-02-10-example-airway-course",
+      "title": "Example: Difficult Airway Skills Day",
+      "start": "2027-02-10",
+      "time": "08:30-17:00",
+      "venue": "Example Hospital Education Centre, Birmingham",
+      "organiser": "Example Anaesthetic Department",
+      "audience": "Stage 1 and 2 anaesthetic residents",
+      "cost": "£120",
+      "summary": "Hands-on workshop covering front-of-neck access, videolaryngoscopy and awake tracheal intubation.",
+      "booking_url": "https://example.org/book",
+      "flyer": "",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-03-05-example-frca-course",
+      "title": "Example: Primary FRCA OSCE Revision Course",
+      "start": "2027-03-05",
+      "end": "2027-03-06",
+      "venue": "Online (Zoom)",
+      "organiser": "Example Course Team",
+      "audience": "Primary FRCA candidates",
+      "cost": "Free",
+      "summary": "Two half-days of OSCE stations with feedback from examiners.",
+      "booking_url": "https://example.org/osce",
+      "closing_date": "2027-02-20",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2026-01-01-example-past-event",
+      "title": "Example: past event (should not show)",
+      "start": "2026-01-01",
+      "venue": "Nowhere",
+      "added": "2026-12-17"
+    }
+  ]
+}
