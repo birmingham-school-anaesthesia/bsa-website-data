@@ -33,11 +33,14 @@ e.g. `flyers/2027-02-10-airway-day.pdf`.
 | `cost` | no | `£120`, `Free` | |
 | `summary` | no | one or two plain sentences | no copied blocks of text |
 | `booking_url` | no | `https://...` | public booking or info page |
+| `booking_email` | no | `courses@example.nhs.uk` or a list | only an address the advert itself gives for booking or enquiries |
+| `more_links` | no | `[{"text": "Register to teach", "url": "https://..."}]` | extra links shown after the booking link |
 | `closing_date` | no | `2027-01-31` | booking deadline, shown if in the future |
 | `flyer` | no | `flyers/2027-02-10-airway-day.pdf` | path in this folder, or a full URL |
 | `added` | yes | `2026-12-17` | date the entry was made |
 
-This repo is public. Do not put personal email addresses, phone numbers or
-anything else private in an entry; use the organiser's public booking page.
+This repo is public. Phone numbers and private details never go in an entry.
+An email address goes only in `booking_email`, and only when the advert itself
+publishes it as the way to book or enquire.
 
 `sample-events.json` holds made-up entries for testing the widget only.

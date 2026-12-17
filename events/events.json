@@ -1,4 +1,121 @@
 {
   "updated": "2026-12-17",
-  "events": []
+  "events": [
+    {
+      "id": "2027-01-14-em-winter-scientific-meeting",
+      "title": "East Midlands School of Anaesthesia Winter Scientific Meeting",
+      "start": "2027-01-14",
+      "end": "2027-01-15",
+      "venue": "East Midlands",
+      "organiser": "East Midlands School of Anaesthesia",
+      "audience": "Open to West Midlands residents",
+      "cost": "Free",
+      "booking_email": "wsm2027@emanaesthesia.org.uk",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-01-15-walsall-primary-frca-osce",
+      "title": "Walsall Primary FRCA OSCE Course",
+      "start": "2027-01-15",
+      "venue": "Walsall Manor Hospital",
+      "audience": "Primary FRCA candidates",
+      "summary": "Two full practice OSCEs before the February sitting.",
+      "booking_url": "https://medtribe.com/courses/walsall-primary-frca-osce-course-january-2027-for-february-2027-sitting",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-01-27-russells-hall-final-frca-teaching",
+      "title": "Russells Hall Final FRCA Teaching Day",
+      "start": "2027-01-27",
+      "time": "09:30-16:15",
+      "venue": "Russells Hall Hospital, Dudley (anaesthetic department, 1st floor, opposite the main theatre entrance)",
+      "audience": "Final FRCA candidates",
+      "summary": "Face to face; lunch not provided. To attend, email Dr Caroline Moody or Dr Radhika Patel.",
+      "booking_email": [
+        "caroline.moody@nhs.net",
+        "radhika.patel14@nhs.net"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-02-04-mepa-residents",
+      "title": "MEPA – Managing Emergencies in Paediatric Anaesthesia (residents)",
+      "start": "2027-02-04",
+      "audience": "Residents",
+      "venue": "Education Resource Centre, Birmingham Women's Hospital",
+      "summary": "One-day high-fidelity simulation course, 5 CPD points.",
+      "booking_email": "mepabch@gmail.com",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-02-22-birmingham-pocus",
+      "title": "Birmingham Point of Care Ultrasound Course",
+      "start": "2027-02-22",
+      "end": "2027-02-23",
+      "time": "08:30-17:00",
+      "venue": "Delta Hotels by Marriott, 12 Hagley Road, Five Ways, Birmingham B16 8SJ",
+      "organiser": "Midland Acute and Critical Care Education Ltd",
+      "cost": "£300 for one day, £450 for both",
+      "summary": "Day 1: FUSIC/FAMUS lung, abdomen and DVT. Day 2: FUSIC Heart. Lots of hands-on scanning; lunch and refreshments included.",
+      "booking_email": "macceducationltd@gmail.com",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-03-11-wrap",
+      "title": "WRAP – West Midlands Regional Anaesthesia Programme",
+      "start": "2027-03-11",
+      "venue": "Russells Hall Hospital",
+      "booking_url": "https://forms.gle/gwG2uZu1jVFGXvNEA",
+      "more_links": [
+        {
+          "text": "Stage 2/3 resident who wants to teach? Register interest",
+          "url": "https://forms.gle/EXtUf9Wpp7BozCGS9"
+        },
+        {
+          "text": "Know someone who could be a model (£100)?",
+          "url": "https://forms.gle/ZfoQwvZmyJ75tSxM7"
+        }
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-04-30-bacpac",
+      "title": "BACPAC – Birmingham Acute Paediatric Airway Course",
+      "start": "2027-04-30",
+      "venue": "Birmingham Children's Hospital",
+      "summary": "One-day practical paediatric airway course (simulation, videolaryngoscopes, fibreoptic intubation). Maximum 9 candidates, 4 CPD.",
+      "booking_email": "mary.cheung2@nhs.net",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-05-10-mepa-consultants",
+      "title": "MEPA – Managing Emergencies in Paediatric Anaesthesia (consultants)",
+      "start": "2027-05-10",
+      "audience": "Consultants",
+      "venue": "Education Resource Centre, Birmingham Women's Hospital",
+      "summary": "One-day high-fidelity simulation course, 5 CPD points.",
+      "booking_email": "mepabch@gmail.com",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-10-12-mepa-residents",
+      "title": "MEPA – Managing Emergencies in Paediatric Anaesthesia (residents)",
+      "start": "2027-10-12",
+      "audience": "Residents",
+      "venue": "Education Resource Centre, Birmingham Women's Hospital",
+      "summary": "One-day high-fidelity simulation course, 5 CPD points.",
+      "booking_email": "mepabch@gmail.com",
+      "added": "2026-12-17"
+    },
+    {
+      "id": "2027-12-10-mepa-consultants",
+      "title": "MEPA – Managing Emergencies in Paediatric Anaesthesia (consultants)",
+      "start": "2027-12-10",
+      "audience": "Consultants",
+      "venue": "Education Resource Centre, Birmingham Women's Hospital",
+      "summary": "One-day high-fidelity simulation course, 5 CPD points.",
+      "booking_email": "mepabch@gmail.com",
+      "added": "2026-12-17"
+    }
+  ]
 }

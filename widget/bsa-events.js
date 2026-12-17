@@ -81,7 +81,7 @@
       ".bsa-ev-meta{margin:.1em 0;font-size:.95em}" +
       ".bsa-ev-summary{margin:.4em 0}" +
       ".bsa-ev-actions{margin-top:.4em}" +
-      ".bsa-ev-link{margin-right:1.2em;font-weight:600}" +
+      ".bsa-ev-link{margin-right:1.2em;font-weight:600;display:inline-block}" +
       ".bsa-ev-note{font-size:.9em;color:#555}";
     var s = document.createElement("style");
     s.id = "bsa-ev-style";
@@ -125,6 +125,17 @@
     var actions = el("p", "bsa-ev-actions");
     var book = safeHref(e.booking_url);
     if (book) actions.appendChild(link(book, "Book or find out more", "Book or find out more: " + e.title));
+    [].concat(e.booking_email || []).forEach(function (m) {
+      if (/^[^@\s]+@[^@\s]+$/.test(m)) {
+        var a = el("a", "bsa-ev-link", "Email " + m);
+        a.href = "mailto:" + m;
+        actions.appendChild(a);
+      }
+    });
+    (e.more_links || []).forEach(function (l) {
+      var u = safeHref(l && l.url);
+      if (u && l.text) actions.appendChild(link(u, l.text, l.text + ": " + e.title));
+    });
     var flyer = safeHref(fileUrl(e.flyer));
     if (flyer) actions.appendChild(link(flyer, "View flyer", "View flyer: " + e.title));
     if (actions.childNodes.length) li.appendChild(actions);
