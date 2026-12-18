@@ -13,6 +13,12 @@ you never commit to `main`.
 - In Gmail, search `label:"BSA Events" -label:"BSA Events/Processed"`.
   These are adverts sent to the BSA events inbox (forwarded emails, WhatsApp
   shares, NHSmail forwards). If there are none, stop: do nothing else.
+- **Email scope (strict).** The Gmail account also holds the webmaster's
+  personal mail. Run only the one search above. Never run any other Gmail
+  search, never list or browse the inbox, and never open a message or thread
+  that does not carry the `BSA Events` label. If a result was not sent to
+  `events@thebsa.info` or `bsa.events.inbox@gmail.com`, skip it without
+  reading further.
 - Read each message in full, including the forwarded original. Open every
   attachment (PDF or image flyer) with the Gmail attachment tool. If the
   message is only a link, fetch the page.
