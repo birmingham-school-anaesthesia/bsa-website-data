@@ -12,10 +12,12 @@ const keep = [], gone = [];
 for (const e of data.events) ((e.end || e.start) < today ? gone : keep).push(e);
 if (!gone.length) { console.log("No past events."); process.exit(0); }
 
-const stillUsed = new Set(keep.map((e) => e.flyer).filter(Boolean));
+const files = (e) => [e.flyer, e.flyer_image].filter(Boolean);
+const stillUsed = new Set(keep.flatMap(files)); // repeat dates can share one poster
 for (const e of gone) {
-  if (e.flyer && !/^https?:/.test(e.flyer) && !stillUsed.has(e.flyer)) {
-    const p = join("events", e.flyer);
+  for (const f of files(e)) {
+    if (/^https?:/.test(f) || stillUsed.has(f)) continue;
+    const p = join("events", f);
     if (existsSync(p)) unlinkSync(p);
   }
   console.log(`Removed ${e.id}`);
