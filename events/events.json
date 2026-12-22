@@ -62,7 +62,8 @@
       "summary": "Saturday meeting with a morning of talks and afternoon hands-on ultrasound workshops (Plan A blocks, gastric POCUS, nerve catheters). 6 ESRA CPD points; food included.",
       "booking_url": "https://bookcpd.com/events/esra-4th-world-day-of-regional-anaesthesia-pain-medicine-wrightington-orthopedic-hospital",
       "flyer": "flyers/2027-01-30-esra-world-day-regional-anaesthesia.jpg",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "flyer_image": "flyers/2027-01-30-esra-world-day-regional-anaesthesia-poster.jpg"
     },
     {
       "id": "2027-02-04-mepa-residents",
@@ -72,7 +73,8 @@
       "venue": "Education Resource Centre, Birmingham Women's Hospital",
       "summary": "One-day high-fidelity simulation course, 5 CPD points.",
       "booking_email": "mepabch@gmail.com",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-04-mepa-residents-poster.jpg"
     },
     {
       "id": "2027-02-22-birmingham-pocus",
@@ -85,7 +87,8 @@
       "cost": "£300 for one day, £450 for both",
       "summary": "Day 1: FUSIC/FAMUS lung, abdomen and DVT. Day 2: FUSIC Heart. Lots of hands-on scanning; lunch and refreshments included.",
       "booking_email": "macceducationltd@gmail.com",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-22-birmingham-pocus-poster.jpg"
     },
     {
       "id": "2027-02-24-maets",
@@ -99,7 +102,8 @@
       "summary": "A full-day simulation course where anaesthesia, ENT and theatre staff work through realistic theatre scenarios together.",
       "booking_url": "https://www.eventbrite.co.uk/e/multidisciplinary-anaesthesia-ent-theatre-staff-simulation-tickets-1989903636343",
       "closing_date": "2027-02-23",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-24-maets-poster.jpg"
     },
     {
       "id": "2027-03-11-wrap",
@@ -118,7 +122,8 @@
         }
       ],
       "added": "2026-12-17",
-      "flyer": "flyers/2027-03-11-wrap.pdf"
+      "flyer": "flyers/2027-03-11-wrap.pdf",
+      "flyer_image": "flyers/2027-03-11-wrap-poster.jpg"
     },
     {
       "id": "2027-04-14-rcoa-cardiac-disease-symposium",
@@ -145,7 +150,8 @@
       "summary": "Talks, workshops and debate on human factors, technology and safety culture. Mainly aimed at surgical residents, with some sessions relevant to anaesthetists. Trainee places are booked by email; see the booking page.",
       "booking_url": "https://services.rcsed.ac.uk/events-courses/event-details-rcsed-surgical-safety-summit-operating-as-One-for-safer-healthcare",
       "flyer": "flyers/2027-04-29-rcsed-surgical-safety-summit.pdf",
-      "added": "2026-12-22"
+      "added": "2026-12-22",
+      "flyer_image": "flyers/2027-04-29-rcsed-surgical-safety-summit-poster.jpg"
     },
     {
       "id": "2027-04-30-bacpac",
@@ -154,7 +160,8 @@
       "venue": "Birmingham Children's Hospital",
       "summary": "One-day practical paediatric airway course (simulation, videolaryngoscopes, fibreoptic intubation). Maximum 9 candidates, 4 CPD.",
       "booking_email": "mary.cheung2@nhs.net",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-04-30-bacpac-poster.jpg"
     },
     {
       "id": "2027-04-30-chest-drain",
@@ -176,7 +183,8 @@
       "venue": "Education Resource Centre, Birmingham Women's Hospital",
       "summary": "One-day high-fidelity simulation course, 5 CPD points.",
       "booking_email": "mepabch@gmail.com",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-04-mepa-residents-poster.jpg"
     },
     {
       "id": "2027-05-12-anaesthesia-2027",
@@ -198,7 +206,8 @@
       "venue": "Education Resource Centre, Birmingham Women's Hospital",
       "summary": "One-day high-fidelity simulation course, 5 CPD points.",
       "booking_email": "mepabch@gmail.com",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-04-mepa-residents-poster.jpg"
     },
     {
       "id": "2027-12-10-mepa-consultants",
@@ -208,7 +217,8 @@
       "venue": "Education Resource Centre, Birmingham Women's Hospital",
       "summary": "One-day high-fidelity simulation course, 5 CPD points.",
       "booking_email": "mepabch@gmail.com",
-      "added": "2026-12-17"
+      "added": "2026-12-17",
+      "flyer_image": "flyers/2027-02-04-mepa-residents-poster.jpg"
     }
   ]
 }

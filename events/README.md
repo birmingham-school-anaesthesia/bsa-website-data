@@ -38,6 +38,7 @@ e.g. `flyers/2027-02-10-airway-day.pdf`.
 | `more_links` | no | `[{"text": "Register to teach", "url": "https://..."}]` | extra links shown after the booking link |
 | `closing_date` | no | `2027-01-31` | booking deadline, shown if in the future |
 | `flyer` | no | `flyers/2027-02-10-airway-day.pdf` | path in this folder, or a full URL |
+| `flyer_image` | no | `flyers/2027-02-10-airway-day-poster.jpg` | picture of the poster, made by `scripts/make-poster.sh`. For the new website only: the current site ignores it |
 | `added` | yes | `2026-12-17` | date the entry was made |
 
 This repo is public. Phone numbers and private details never go in an entry.

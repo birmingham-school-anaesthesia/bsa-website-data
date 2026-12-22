@@ -38,7 +38,33 @@ one entry per date. Follow the field rules in `events/README.md`. In short:
 - `flyer`: if there is a flyer attachment, save it as
   `events/flyers/<id>.<pdf|jpg|png>` and point `flyer` at `flyers/<id>.<ext>`.
   Skip flyers over 5 MB and say so in the pull request.
+- `flyer_image`: see "Posters" below.
 - `added`: today's date.
+
+### Posters
+
+The new website (planned launch 25 January 2027) shows a picture of each
+event's poster. The current site ignores `flyer_image`, so saving one changes
+nothing there. Do this for every advert:
+
+1. Look at the message's attachment list. A poster is an attached PDF or
+   picture that advertises the event. Ignore logos, signature pictures and
+   photos of people. A plain timetable or a letter is not a poster.
+2. Skip this section for an event whose last day (`end`, or `start` if there is
+   no `end`) is before 2027-01-25.
+3. Download the attachment, then run
+   `bash scripts/make-poster.sh <downloaded file> <event id>`. It turns page 1
+   of a PDF, or a picture, into `events/flyers/<id>-poster.jpg`.
+4. Open the picture it made and check that it is readable, the right way up and
+   for this event. If the poster gives a date that differs from the entry, say
+   so under "Please check".
+5. Set `flyer_image` to `flyers/<id>-poster.jpg`. If one poster covers several
+   dates, make it once, for the first date, and use that same path in each entry.
+6. If the event is already in the list without a `flyer_image`, add it to that
+   entry and list it under "Updated entries".
+7. If there is no poster, still add the event. Never use a picture from a web
+   search or make one up. Record it in the pull request as described in
+   section 3.
 
 ### Duplicates
 
@@ -74,9 +100,16 @@ what is known and flag it under "Please check".
 - Commit and push, then open a pull request titled
   `New events for review (<today, e.g. 18 Dec 2026>)`. In the body, give a
   short table (Date | Event | Where | Source: Gmail/WhatsApp/NHSmail forward,
-  with the original email's subject), then "Updated entries", "Duplicates
+  with the original email's subject), then "Posters", "Updated entries", "Duplicates
   skipped", "Please check" and "Skipped" sections (leave out empty ones). End by saying: merge to publish, or delete any entry you don't
   want before merging.
+- "Posters" section: for each event with a new poster, show the picture so the
+  webmaster can approve it:
+  `![<title>](https://raw.githubusercontent.com/birmingham-school-anaesthesia/bsa-website-data/<commit sha>/events/flyers/<id>-poster.jpg)`.
+  Then list every event that came without one. If the email mentions an
+  attachment, flyer or poster but none is attached, write "Poster missing: the
+  email mentions one but it was not attached. It may have been dropped when
+  forwarded, so please forward it again with the file attached."
 - Assign the pull request to `Stumpyf1Allan` and request their review.
 
 ## 4. Tidy up
@@ -85,4 +118,5 @@ what is known and flag it under "Please check".
   (create the label if it does not exist). Do not delete, archive, reply to
   or forward any email.
 - Finish with a two-line summary: how many adverts were read, how many
-  entries were proposed, and the pull request link.
+  entries were proposed, how many have a poster, any "Poster missing" events by
+  name, and the pull request link.
