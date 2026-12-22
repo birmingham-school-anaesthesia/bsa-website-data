@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "events": [
     {
       "id": "2027-01-14-em-winter-scientific-meeting",
@@ -24,6 +24,19 @@
       "added": "2026-12-17"
     },
     {
+      "id": "2027-01-26-rcoa-anaesthetic-updates",
+      "title": "Anaesthetic Updates – January 2027",
+      "start": "2027-01-26",
+      "end": "2027-01-28",
+      "time": "09:00-17:00",
+      "venue": "Royal College of Anaesthetists, 20 Queen Elizabeth Street, London SE1 2LS, and online",
+      "organiser": "Royal College of Anaesthetists",
+      "audience": "Anaesthetists at any career stage",
+      "summary": "Three days of updates across anaesthesia, critical care, perioperative care and pain management. 15 CPD credits anticipated.",
+      "booking_url": "https://rcoa.ac.uk/events/anaesthetic-updates-january-2027",
+      "added": "2026-12-22"
+    },
+    {
       "id": "2027-01-27-russells-hall-final-frca-teaching",
       "title": "Russells Hall Final FRCA Teaching Day",
       "start": "2027-01-27",
@@ -36,6 +49,20 @@
         "radhika.patel14@nhs.net"
       ],
       "added": "2026-12-17"
+    },
+    {
+      "id": "2027-01-30-esra-world-day-regional-anaesthesia",
+      "title": "4th ESRA World Day of Regional Anaesthesia and Pain Medicine",
+      "start": "2027-01-30",
+      "time": "09:00-17:00",
+      "venue": "Wrightington Hospital Conference Centre, Hall Lane, Appley Bridge, Wigan WN6 9EP",
+      "organiser": "Wrightington Regional Anaesthesia Interest Group",
+      "audience": "Consultants, SAS doctors and anaesthetists in training",
+      "cost": "£70 ESRA or RA-UK members, £90 non-members",
+      "summary": "Saturday meeting with a morning of talks and afternoon hands-on ultrasound workshops (Plan A blocks, gastric POCUS, nerve catheters). 6 ESRA CPD points; food included.",
+      "booking_url": "https://bookcpd.com/events/esra-4th-world-day-of-regional-anaesthesia-pain-medicine-wrightington-orthopedic-hospital",
+      "flyer": "flyers/2027-01-30-esra-world-day-regional-anaesthesia.jpg",
+      "added": "2026-12-22"
     },
     {
       "id": "2027-02-04-mepa-residents",
@@ -92,6 +119,33 @@
       ],
       "added": "2026-12-17",
       "flyer": "flyers/2027-03-11-wrap.pdf"
+    },
+    {
+      "id": "2027-04-14-rcoa-cardiac-disease-symposium",
+      "title": "Cardiac Disease and Anaesthesia Symposium 2027",
+      "start": "2027-04-14",
+      "end": "2027-04-15",
+      "time": "Day 1 09:30-17:10, day 2 08:55-16:45",
+      "venue": "Royal College of Anaesthetists, 20 Queen Elizabeth Street, London SE1 2LS, and online",
+      "organiser": "Royal College of Anaesthetists",
+      "audience": "All practising anaesthetists",
+      "summary": "Two days on perioperative care for patients with cardiac disease, including pulmonary hypertension, congenital and valvular heart disease. 10 CPD credits anticipated.",
+      "booking_url": "https://www.rcoa.ac.uk/events/cardiac-disease-anaesthesia-symposium-2027",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "2027-04-29-rcsed-surgical-safety-summit",
+      "title": "RCSEd Surgical Safety Summit – Operating as One to Improve Patient Safety",
+      "start": "2027-04-29",
+      "time": "08:15-17:25",
+      "venue": "Royal College of Surgeons of Edinburgh, Nicolson Street, Edinburgh EH8 9DW",
+      "organiser": "Royal College of Surgeons of Edinburgh",
+      "audience": "Surgeons, residents and the wider perioperative team",
+      "cost": "Trainees £140, standard £170 (£175 and £215 from 6 January 2027)",
+      "summary": "Talks, workshops and debate on human factors, technology and safety culture. Mainly aimed at surgical residents, with some sessions relevant to anaesthetists. Trainee places are booked by email; see the booking page.",
+      "booking_url": "https://services.rcsed.ac.uk/events-courses/event-details-rcsed-surgical-safety-summit-operating-as-One-for-safer-healthcare",
+      "flyer": "flyers/2027-04-29-rcsed-surgical-safety-summit.pdf",
+      "added": "2026-12-22"
     },
     {
       "id": "2027-04-30-bacpac",
