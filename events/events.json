@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-25",
   "events": [
     {
       "id": "2027-01-14-em-winter-scientific-meeting",
@@ -22,6 +22,18 @@
       "summary": "Two full practice OSCEs before the February sitting.",
       "booking_url": "https://medtribe.com/courses/walsall-primary-frca-osce-course-january-2027-for-february-2027-sitting",
       "added": "2026-12-17"
+    },
+    {
+      "id": "2027-01-15-midlands-resident-doctors-event",
+      "title": "Midlands Resident Doctors Event 2027",
+      "start": "2027-01-15",
+      "venue": "University Hospitals Coventry & Warwickshire (UHCW)",
+      "organiser": "NHS England (Midlands)",
+      "audience": "All resident doctors in training across the East and West Midlands",
+      "cost": "Free",
+      "summary": "Covers understanding the NHS, navigating training, communication and cultural awareness, with time to network. Places are limited and first come, first served; email for the registration link.",
+      "booking_email": "cristina.cusu@nhs.net",
+      "added": "2026-12-25"
     },
     {
       "id": "2027-01-26-rcoa-anaesthetic-updates",
@@ -75,6 +87,18 @@
       "booking_email": "mepabch@gmail.com",
       "added": "2026-12-17",
       "flyer_image": "flyers/2027-02-04-mepa-residents-poster.jpg"
+    },
+    {
+      "id": "2027-02-05-midlands-resident-doctors-event",
+      "title": "Midlands Resident Doctors Event 2027",
+      "start": "2027-02-05",
+      "venue": "University Hospitals Coventry & Warwickshire (UHCW)",
+      "organiser": "NHS England (Midlands)",
+      "audience": "All resident doctors in training across the East and West Midlands",
+      "cost": "Free",
+      "summary": "Covers understanding the NHS, navigating training, communication and cultural awareness, with time to network. Places are limited and first come, first served; email for the registration link.",
+      "booking_email": "cristina.cusu@nhs.net",
+      "added": "2026-12-25"
     },
     {
       "id": "2027-02-22-birmingham-pocus",
